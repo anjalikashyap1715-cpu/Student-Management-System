@@ -1,0 +1,3 @@
+101 "Anjali" "CSE" 87
+102 "Rahul" "ECE" 90
+103 "amar" "CSE" 90
